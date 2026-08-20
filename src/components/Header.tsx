@@ -1,5 +1,5 @@
 import { Button } from "@/components/ui/button";
-import { Link, useLocation } from "react-router-dom";
+import Link from "next/link";
 import { useState, useEffect } from "react";
 import { ChevronDown, Factory, Droplets, Cog, HardHat, Cpu, MonitorSmartphone, Wifi, BarChart3, Menu, X, Wrench, Package } from "lucide-react";
 import {
@@ -49,7 +49,7 @@ export function Header() {
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
       <div className="container flex h-20 items-center justify-between">
-        <Link to="/" className="flex items-center space-x-2" onClick={() => setMobileOpen(false)}>
+        <Link href="/" className="flex items-center space-x-2" onClick={() => setMobileOpen(false)}>
           <img
             src="/assets/logo/bsw-logo.png"
             alt="BSW Engineering Logo"
@@ -70,7 +70,7 @@ export function Header() {
                     {engineeringProducts.map((item) => (
                       <NavigationMenuLink asChild key={item.href}>
                         <Link
-                          to={item.href}
+                          href={item.href}
                           className="flex gap-4 p-3 hover:bg-secondary rounded-lg transition-colors group"
                         >
                           <div className="w-10 h-10 rounded bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
@@ -100,7 +100,7 @@ export function Header() {
                     {technologyServices.map((item) => (
                       <NavigationMenuLink asChild key={item.href}>
                         <Link
-                          to={item.href}
+                          href={item.href}
                           className="flex gap-4 p-3 hover:bg-secondary rounded-lg transition-colors group"
                         >
                           <div className="w-10 h-10 rounded bg-accent/10 flex items-center justify-center shrink-0 group-hover:bg-accent/20 transition-colors">
@@ -123,16 +123,16 @@ export function Header() {
             </NavigationMenuList>
           </NavigationMenu>
 
-          <Link to="/industries" className="transition-colors hover:text-primary">Industries</Link>
-          <Link to="/case-studies" className="transition-colors hover:text-primary">Case Studies</Link>
-          <Link to="/resources" className="transition-colors hover:text-primary">Resources</Link>
-          <Link to="/about" className="transition-colors hover:text-primary">About</Link>
-          <Link to="/contact" className="transition-colors hover:text-primary">Contact</Link>
+          <Link href="/industries" className="transition-colors hover:text-primary">Industries</Link>
+          <Link href="/case-studies" className="transition-colors hover:text-primary">Case Studies</Link>
+          <Link href="/resources" className="transition-colors hover:text-primary">Resources</Link>
+          <Link href="/about" className="transition-colors hover:text-primary">About</Link>
+          <Link href="/contact" className="transition-colors hover:text-primary">Contact</Link>
         </nav>
 
         <div className="flex items-center gap-4">
 
-          <Link to="/contact">
+          <Link href="/contact">
             <Button className="hidden md:inline-flex bg-accent text-primary-foreground font-heading tracking-wide uppercase">
               Contact BSW
             </Button>
@@ -152,7 +152,7 @@ export function Header() {
       {mobileOpen && (
         <div className="md:hidden border-t border-border bg-background h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="container py-4 flex flex-col gap-1">
-            <Link to="/" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Home</Link>
+            <Link href="/" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Home</Link>
             <div>
               <button 
                 onClick={() => setEngExpanded(!engExpanded)}
@@ -164,7 +164,7 @@ export function Header() {
               {engExpanded && (
                 <div className="flex flex-col gap-1 pl-4 mt-1 mb-2">
                   {engineeringProducts.map((item) => (
-                    <Link key={item.href} to={item.href} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
+                    <Link key={item.href} href={item.href} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
                       <item.icon className="h-4 w-4 text-primary" />
                       {item.label}
                     </Link>
@@ -183,7 +183,7 @@ export function Header() {
               {techExpanded && (
                 <div className="flex flex-col gap-1 pl-4 mt-1 mb-2">
                   {technologyServices.map((item) => (
-                    <Link key={item.href} to={item.href} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
+                    <Link key={item.href} href={item.href} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
                       <item.icon className="h-4 w-4 text-primary" />
                       {item.label}
                     </Link>
@@ -191,13 +191,13 @@ export function Header() {
                 </div>
               )}
             </div>
-            <Link to="/industries" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Industries</Link>
-            <Link to="/case-studies" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Case Studies</Link>
-            <Link to="/resources" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Resources</Link>
-            <Link to="/about" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>About</Link>
-            <Link to="/contact" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Contact</Link>
+            <Link href="/industries" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Industries</Link>
+            <Link href="/case-studies" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Case Studies</Link>
+            <Link href="/resources" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Resources</Link>
+            <Link href="/about" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>About</Link>
+            <Link href="/contact" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Contact</Link>
             <div className="px-3 pt-3">
-              <Link to="/contact" className="w-full block" onClick={() => setMobileOpen(false)}>
+              <Link href="/contact" className="w-full block" onClick={() => setMobileOpen(false)}>
                 <Button className="w-full bg-accent text-primary-foreground font-heading tracking-wide uppercase">
                   Contact Us
                 </Button>

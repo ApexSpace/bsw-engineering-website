@@ -1,6 +1,6 @@
 import { CheckCircle2 } from "lucide-react";
 import { Button } from "./ui/button";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { motion } from "framer-motion";
 
 export function ProductsServicesSection() {
@@ -53,7 +53,7 @@ export function ProductsServicesSection() {
             </ul>
             <div className="mt-8 flex justify-center w-full">
               <Button asChild variant="default" className="font-heading text-base uppercase tracking-wide px-8 w-fit">
-                <Link to="/engineering">View All Products &rarr;</Link>
+                <Link href="/engineering">View All Products &rarr;</Link>
               </Button>
             </div>
           </motion.div>
@@ -88,7 +88,7 @@ export function ProductsServicesSection() {
             </ul>
             <div className="mt-8 flex justify-center w-full">
               <Button asChild variant="default" className="font-heading text-base uppercase tracking-wide px-8 w-fit">
-                <Link to="/technology/services">View All Services &rarr;</Link>
+                <Link href="/technology/services">View All Services &rarr;</Link>
               </Button>
             </div>
           </motion.div>

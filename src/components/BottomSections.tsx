@@ -1,6 +1,6 @@
 import { Shield, FileText, Truck, FileCheck, Headphones, RotateCcw } from "lucide-react";
 import { Button } from "./ui/button";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { motion, Variants } from "framer-motion";
 
 const fadeUpVariant: Variants = {
@@ -180,7 +180,7 @@ export function CTASection() {
         </p>
         <div className="flex flex-col sm:flex-row justify-center gap-4">
           <Button asChild size="lg" className="bg-gray-200 text-black font-heading text-xl uppercase tracking-wide h-14 px-10">
-            <Link to="/contact">Contact BSW</Link>
+            <Link href="/contact">Contact BSW</Link>
           </Button>
           <Button asChild size="lg" variant="outline" className="border-white bg-white/10 text-white font-heading text-xl uppercase tracking-wide h-14 px-10 backdrop-blur-sm">
             <a href="tel:+61458419786">Call +61 458419786</a>

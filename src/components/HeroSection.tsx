@@ -1,6 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -91,13 +91,13 @@ export function HeroSection() {
           
           <div className="flex flex-col sm:flex-row gap-4 pt-6">
             <Button asChild size="lg" className="hero-btn bg-accent text-white font-heading text-xl uppercase tracking-wide h-14 px-8 group transition-all duration-300 hover:bg-white hover:text-black">
-              <Link to="/engineering">
+              <Link href="/engineering">
                 Explore Solutions
                 <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-2" />
               </Link>
             </Button>
             <Button asChild size="lg" variant="outline" className="hero-btn border-white/30 bg-white/5 hover:bg-white/10 text-white font-heading text-xl uppercase tracking-wide h-14 px-8 backdrop-blur-sm transition-all duration-300">
-              <Link to="/about">
+              <Link href="/about">
                 Our Divisions
               </Link>
             </Button>

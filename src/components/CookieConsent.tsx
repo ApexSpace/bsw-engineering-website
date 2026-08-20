@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import { Button } from "./ui/button";
 import { X } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { motion, AnimatePresence } from "framer-motion";
 
 export function CookieConsent() {
@@ -39,7 +39,7 @@ export function CookieConsent() {
           <div className="container mx-auto flex flex-col sm:flex-row items-center justify-between gap-4 max-w-7xl">
             <div className="text-sm text-muted-foreground flex-1 pr-8">
               We use cookies to enhance your browsing experience, serve personalized ads or content, and analyze our traffic. By clicking "Accept All", you consent to our use of cookies. Read our{" "}
-              <Link to="/privacy-policy" className="text-primary underline hover:text-primary/80">
+              <Link href="/privacy-policy" className="text-primary underline hover:text-primary/80">
                 Privacy Policy
               </Link>{" "}
               for more information.

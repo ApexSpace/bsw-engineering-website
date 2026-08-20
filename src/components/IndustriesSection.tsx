@@ -1,5 +1,5 @@
 import { Pickaxe, Droplets, Cpu, Car, HardHat, Box, Shield, Zap, Apple, BatteryCharging, Wind, Train, Film, Sun, Factory, Server, UtilityPole } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { useRef } from "react";
 import gsap from "gsap";
@@ -86,7 +86,7 @@ export function IndustriesSection() {
         
         <div className="mt-16 flex justify-center">
           <Button asChild size="lg" className="bg-primary text-primary-foreground hover:bg-accent hover:text-white font-heading text-lg tracking-wide uppercase px-10 h-16 transition-all duration-300 shadow-xl hover:shadow-accent/20 hover:scale-105">
-            <Link to="/industries">View All Industries</Link>
+            <Link href="/industries">View All Industries</Link>
           </Button>
         </div>
       </div>

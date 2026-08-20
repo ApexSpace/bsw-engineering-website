@@ -1,7 +1,7 @@
 import { useState, type FC } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { ChevronLeft, ChevronRight, ArrowRight } from "lucide-react";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 
 const products = [
   {
@@ -362,7 +362,7 @@ export function ProductShowcase3D() {
               </div>
 
               <Link
-                to={product.link}
+                href={product.link}
                 className="inline-flex items-center gap-2 bg-[#9A0A0A] text-white font-heading font-bold uppercase tracking-[0.15em] text-sm px-6 py-3 transition-all hover:bg-[#6e0404]"
               >
                 View Product Details

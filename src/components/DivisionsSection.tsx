@@ -1,6 +1,6 @@
 import { ArrowRight } from "lucide-react";
 import { Button } from "./ui/button";
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
@@ -62,7 +62,9 @@ export function DivisionsSection() {
         <div className="relative pb-32">
           {/* Engineering Division */}
           <div 
-            ref={(el) => cardsRef.current[0] = el}
+            ref={(el) => {
+              cardsRef.current[0] = el;
+            }}
             className="group relative overflow-hidden rounded-2xl border border-border/50 bg-card shadow-2xl mb-12"
           >
             <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -87,7 +89,7 @@ export function DivisionsSection() {
                   <li className="flex items-center gap-3"><div className="h-2 w-2 rounded-full bg-primary"></div> Maintenance & Overhaul</li>
                 </ul>
                 <Button asChild size="lg" className="w-fit font-heading uppercase tracking-wide bg-primary text-primary-foreground hover:bg-primary/90 transition-colors h-14 px-8">
-                  <Link to="/engineering">Explore Engineering <ArrowRight className="ml-2 h-5 w-5" /></Link>
+                  <Link href="/engineering">Explore Engineering <ArrowRight className="ml-2 h-5 w-5" /></Link>
                 </Button>
               </div>
             </div>
@@ -95,7 +97,9 @@ export function DivisionsSection() {
 
           {/* Technology Division */}
           <div 
-            ref={(el) => cardsRef.current[1] = el}
+            ref={(el) => {
+              cardsRef.current[1] = el;
+            }}
             className="group relative overflow-hidden rounded-2xl border border-border/50 bg-card shadow-2xl"
           >
             <div className="grid grid-cols-1 lg:grid-cols-2">
@@ -120,7 +124,7 @@ export function DivisionsSection() {
                   <li className="flex items-center gap-3"><div className="h-2 w-2 rounded-full bg-accent"></div> IoT & Remote Monitoring</li>
                 </ul>
                 <Button asChild size="lg" className="w-fit font-heading uppercase tracking-wide bg-accent text-white hover:bg-accent/90 transition-colors h-14 px-8">
-                  <Link to="/technology">Explore Technology <ArrowRight className="ml-2 h-5 w-5" /></Link>
+                  <Link href="/technology">Explore Technology <ArrowRight className="ml-2 h-5 w-5" /></Link>
                 </Button>
               </div>
             </div>

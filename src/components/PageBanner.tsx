@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import Link from "next/link";
 import { ChevronRight, Home } from "lucide-react";
 import { motion } from "framer-motion";
 
@@ -44,7 +44,7 @@ export function PageBanner({ title, description, image, breadcrumbs }: PageBanne
           transition={{ duration: 0.5, ease: "easeOut" }}
           className="flex items-center flex-wrap gap-y-1 text-sm font-medium text-muted-foreground mb-8" aria-label="Breadcrumb"
         >
-          <Link to="/" className="hover:text-primary transition-colors flex items-center gap-1">
+          <Link href="/" className="hover:text-primary transition-colors flex items-center gap-1">
             <Home className="h-3.5 w-3.5" />
             <span>Home</span>
           </Link>
@@ -52,7 +52,7 @@ export function PageBanner({ title, description, image, breadcrumbs }: PageBanne
             <span key={index} className="flex items-center gap-1">
               <ChevronRight className="h-3.5 w-3.5 mx-1 text-muted-foreground/50" />
               {crumb.href ? (
-                <Link to={crumb.href} className="hover:text-primary transition-colors">
+                <Link href={crumb.href} className="hover:text-primary transition-colors">
                   {crumb.label}
                 </Link>
               ) : (
