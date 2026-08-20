@@ -41,7 +41,7 @@ export default function Contact() {
               { label: "Sales", value: "+61 406 281 503", href: "tel:+61406281503" },
               { label: "Complaints", value: "+61 406 281 503", href: "tel:+61406281503" },
               { label: "Returns", value: "admin@bswengineering.com", href: "mailto:admin@bswengineering.com" },
-              { label: "Marketing", value: "sales@bswengineering.com", href: "mailto:sales@bswengineering.com" },
+              { label: "Marketing", value: "orders@bswengineering.com", href: "mailto:orders@bswengineering.com" },
             ].map((dept, i) => (
               <motion.div key={i} variants={staggerItem} className="bg-card border border-border p-5 md:p-8 rounded-lg text-center hover:shadow-md transition-shadow">
                 <h4 className="text-xl font-heading font-bold mb-4">{dept.label}</h4>
