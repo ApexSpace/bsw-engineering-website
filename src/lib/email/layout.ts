@@ -33,9 +33,10 @@ export function emailLayout(options: {
   heading: string;
   intro: string;
   fieldsHtml?: string;
+  extraHtml?: string;
   footerNote?: string;
 }) {
-  const { preheader, heading, intro, fieldsHtml, footerNote } = options;
+  const { preheader, heading, intro, fieldsHtml, extraHtml, footerNote } = options;
 
   return `<!DOCTYPE html>
 <html lang="en">
@@ -65,6 +66,7 @@ export function emailLayout(options: {
                     ? `<table role="presentation" width="100%" cellpadding="0" cellspacing="0">${fieldsHtml}</table>`
                     : ""
                 }
+                ${extraHtml || ""}
               </td>
             </tr>
             <tr>

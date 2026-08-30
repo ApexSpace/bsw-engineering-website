@@ -10,15 +10,23 @@ export interface ContactEmailData {
   message: string;
 }
 
+export interface QuoteLineItem {
+  slug: string;
+  name: string;
+  partNo?: string;
+  href?: string;
+  quantity: number;
+  note?: string;
+}
+
 export interface QuoteEmailData {
   firstName: string;
   lastName: string;
   email: string;
   company?: string;
   phone?: string;
-  product?: string;
-  quantity?: string;
-  message: string;
+  message?: string;
+  items: QuoteLineItem[];
 }
 
 export type EmailPayload = ContactEmailData | QuoteEmailData;

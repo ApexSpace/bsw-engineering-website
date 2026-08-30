@@ -12,6 +12,15 @@ const contactSchema = z.object({
   message: z.string().trim().min(1).max(5000),
 });
 
+const quoteItemSchema = z.object({
+  slug: z.string().trim().min(1).max(120),
+  name: z.string().trim().min(1).max(200),
+  partNo: z.string().trim().max(80).optional(),
+  href: z.string().trim().max(300).optional(),
+  quantity: z.number().int().positive().max(9999),
+  note: z.string().trim().max(500).optional(),
+});
+
 const quoteSchema = z.object({
   type: z.literal("quote"),
   firstName: z.string().trim().min(1).max(80),
@@ -19,9 +28,8 @@ const quoteSchema = z.object({
   email: z.string().trim().email().max(160),
   company: z.string().trim().max(160).optional(),
   phone: z.string().trim().max(40).optional(),
-  product: z.string().trim().max(200).optional(),
-  quantity: z.string().trim().max(40).optional(),
-  message: z.string().trim().min(1).max(5000),
+  message: z.string().trim().max(5000).optional(),
+  items: z.array(quoteItemSchema).min(1).max(50),
 });
 
 const payloadSchema = z.discriminatedUnion("type", [contactSchema, quoteSchema]);

@@ -1,7 +1,11 @@
+"use client";
+
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { useState, useEffect } from "react";
 import { ChevronDown, Factory, Droplets, Cog, HardHat, Cpu, MonitorSmartphone, Wifi, BarChart3, Menu, X, Wrench, Package } from "lucide-react";
+import { QuoteCartButton } from "@/components/catalog/QuoteCartButton";
+import { CATALOG_BASE_PATH, getCatalogNav, QUOTE_PATH } from "@/lib/catalog";
 import {
   NavigationMenu,
   NavigationMenuContent,
@@ -11,8 +15,9 @@ import {
   NavigationMenuTrigger,
 } from "@/components/ui/navigation-menu";
 
+const catalogNav = getCatalogNav();
+
 const engineeringProducts = [
-  { label: "All Products", href: "/products", icon: Package, desc: "Explore our complete range of industrial products." },
   { label: "Pressure Vessels", href: "/engineering/pressure-vessels", icon: Factory, desc: "ASME certified vessels engineered for high-pressure applications." },
   { label: "Storage Tanks", href: "/engineering/storage-tanks", icon: Droplets, desc: "Custom-built storage solutions for various industrial liquids." },
   { label: "Conveyor Systems", href: "/engineering/conveyor-systems", icon: Cog, desc: "Heavy-duty material handling systems for mining and manufacturing." },
@@ -32,6 +37,7 @@ const technologyServices = [
 
 export function Header() {
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [productsExpanded, setProductsExpanded] = useState(false);
   const [engExpanded, setEngExpanded] = useState(false);
   const [techExpanded, setTechExpanded] = useState(false);
 
@@ -61,6 +67,54 @@ export function Header() {
         <nav className="hidden lg:flex items-center gap-6 text-sm font-medium">
           <NavigationMenu>
             <NavigationMenuList className="gap-2">
+              <NavigationMenuItem>
+                <NavigationMenuTrigger className="bg-transparent hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent data-[active]:bg-transparent hover:text-primary px-2 text-sm font-medium transition-colors">
+                  Products
+                </NavigationMenuTrigger>
+                <NavigationMenuContent>
+                  <div className="w-[600px] p-6 grid grid-cols-2 gap-4">
+                    <NavigationMenuLink asChild>
+                      <Link
+                        href={CATALOG_BASE_PATH}
+                        className="flex gap-4 p-3 hover:bg-secondary rounded-lg transition-colors group"
+                      >
+                        <div className="w-10 h-10 rounded bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                          <Package className="h-5 w-5 text-primary" />
+                        </div>
+                        <div>
+                          <div className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
+                            All Products
+                          </div>
+                          <p className="text-xs text-muted-foreground mt-1 line-clamp-2">
+                            Browse the full BSW electrical and industrial catalogue.
+                          </p>
+                        </div>
+                      </Link>
+                    </NavigationMenuLink>
+                    {catalogNav.map((item) => (
+                      <NavigationMenuLink asChild key={item.href}>
+                        <Link
+                          href={item.href}
+                          className="flex gap-4 p-3 hover:bg-secondary rounded-lg transition-colors group"
+                        >
+                          <div className="w-10 h-10 rounded bg-primary/10 flex items-center justify-center shrink-0 group-hover:bg-primary/20 transition-colors">
+                            <Package className="h-5 w-5 text-primary" />
+                          </div>
+                          <div>
+                            <div className="text-sm font-bold text-foreground group-hover:text-primary transition-colors">
+                              {item.label}
+                            </div>
+                            <p className="text-xs text-muted-foreground mt-1 line-clamp-2">
+                              {item.description}
+                            </p>
+                          </div>
+                        </Link>
+                      </NavigationMenuLink>
+                    ))}
+                  </div>
+                </NavigationMenuContent>
+              </NavigationMenuItem>
+
               <NavigationMenuItem>
                 <NavigationMenuTrigger className="bg-transparent hover:bg-transparent focus:bg-transparent data-[state=open]:bg-transparent data-[active]:bg-transparent hover:text-primary px-2 text-sm font-medium transition-colors">
                   Engineering Solutions
@@ -130,8 +184,8 @@ export function Header() {
           <Link href="/contact" className="transition-colors hover:text-primary">Contact</Link>
         </nav>
 
-        <div className="flex items-center gap-4">
-
+        <div className="flex items-center gap-2 md:gap-4">
+          <QuoteCartButton />
           <Link href="/contact">
             <Button className="hidden md:inline-flex bg-accent text-primary-foreground font-heading tracking-wide uppercase">
               Contact BSW
@@ -139,7 +193,7 @@ export function Header() {
           </Link>
           {/* Mobile menu toggle */}
           <button
-            className="md:hidden p-2 rounded-md hover:bg-secondary transition-colors"
+            className="lg:hidden p-2 rounded-md hover:bg-secondary transition-colors"
             onClick={() => setMobileOpen(!mobileOpen)}
             aria-label="Toggle menu"
           >
@@ -150,9 +204,36 @@ export function Header() {
 
       {/* Mobile Nav */}
       {mobileOpen && (
-        <div className="md:hidden border-t border-border bg-background h-[calc(100vh-5rem)] overflow-y-auto">
+        <div className="lg:hidden border-t border-border bg-background h-[calc(100vh-5rem)] overflow-y-auto">
           <div className="container py-4 flex flex-col gap-1">
             <Link href="/" className="px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium" onClick={() => setMobileOpen(false)}>Home</Link>
+            <div>
+              <button
+                onClick={() => setProductsExpanded(!productsExpanded)}
+                className="w-full flex items-center justify-between px-3 py-3 rounded-lg hover:bg-secondary text-sm font-medium"
+              >
+                Products
+                <ChevronDown className={`h-4 w-4 text-muted-foreground transition-transform ${productsExpanded ? "rotate-180" : ""}`} />
+              </button>
+              {productsExpanded && (
+                <div className="flex flex-col gap-1 pl-4 mt-1 mb-2">
+                  <Link href={CATALOG_BASE_PATH} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
+                    <Package className="h-4 w-4 text-primary" />
+                    All Products
+                  </Link>
+                  {catalogNav.map((item) => (
+                    <Link key={item.href} href={item.href} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
+                      <Package className="h-4 w-4 text-primary" />
+                      {item.label}
+                    </Link>
+                  ))}
+                  <Link href={QUOTE_PATH} className="flex items-center gap-3 px-3 py-2.5 rounded-lg hover:bg-secondary text-sm" onClick={() => setMobileOpen(false)}>
+                    <Package className="h-4 w-4 text-primary" />
+                    Request a Quote
+                  </Link>
+                </div>
+              )}
+            </div>
             <div>
               <button 
                 onClick={() => setEngExpanded(!engExpanded)}

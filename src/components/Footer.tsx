@@ -37,6 +37,7 @@ export function Footer() {
           <ul className="space-y-2 text-sm text-muted-foreground">
             <li><Link href="/engineering" className="hover:text-primary transition-colors">Division Overview</Link></li>
             <li><Link href="/products" className="hover:text-primary transition-colors">All Products</Link></li>
+            <li><Link href="/quote" className="hover:text-primary transition-colors">Request a Quote</Link></li>
             <li><Link href="/engineering/pressure-vessels" className="hover:text-primary transition-colors">Pressure Vessels</Link></li>
             <li><Link href="/engineering/storage-tanks" className="hover:text-primary transition-colors">Storage Tanks</Link></li>
             <li><Link href="/engineering/conveyor-systems" className="hover:text-primary transition-colors">Conveyor Systems</Link></li>

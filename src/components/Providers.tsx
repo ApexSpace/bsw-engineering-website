@@ -10,6 +10,7 @@ import { ScrollToTop } from "@/components/ScrollToTop";
 import { ScrollProgress } from "@/components/ScrollProgress";
 import { BackToTop } from "@/components/BackToTop";
 import { CookieConsent } from "@/components/CookieConsent";
+import { QuoteCartProvider } from "@/lib/quote-cart";
 import { useState } from "react";
 
 export function Providers({ children }: { children: React.ReactNode }) {
@@ -18,16 +19,18 @@ export function Providers({ children }: { children: React.ReactNode }) {
   return (
     <ReactLenis root>
       <QueryClientProvider client={queryClient}>
-        <TooltipProvider>
-          <Toaster />
-          <Sonner />
-          <SubscribePopup />
-          <ScrollToTop />
-          <ScrollProgress />
-          <BackToTop />
-          <CookieConsent />
-          {children}
-        </TooltipProvider>
+        <QuoteCartProvider>
+          <TooltipProvider>
+            <Toaster />
+            <Sonner />
+            <SubscribePopup />
+            <ScrollToTop />
+            <ScrollProgress />
+            <BackToTop />
+            <CookieConsent />
+            {children}
+          </TooltipProvider>
+        </QuoteCartProvider>
       </QueryClientProvider>
     </ReactLenis>
   );

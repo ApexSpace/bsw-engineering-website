@@ -1,0 +1,4670 @@
+{
+  "categories": [
+    {
+      "slug": "cable",
+      "name": "Cable",
+      "description": "Power, control, instrumentation, fire-rated, mining and rubber cables for industrial Australian installations.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "orange-circular-power-cable",
+          "name": "Orange Circular Power Cable"
+        },
+        {
+          "slug": "fire-rated-cable",
+          "name": "Fire Rated Cable"
+        },
+        {
+          "slug": "mining-cable",
+          "name": "Mining Cable"
+        },
+        {
+          "slug": "flexible-building-wire",
+          "name": "Flexible Building Wire"
+        },
+        {
+          "slug": "control-cable",
+          "name": "Control Cable"
+        },
+        {
+          "slug": "screened-control-cable",
+          "name": "Screened Control Cable"
+        },
+        {
+          "slug": "screened-power-cable",
+          "name": "Screened Power Cable"
+        },
+        {
+          "slug": "bus-system-high-temperature-cable",
+          "name": "Bus System / High Temperature Cable"
+        },
+        {
+          "slug": "bus-system-cable",
+          "name": "Bus System Cable"
+        },
+        {
+          "slug": "high-temperature-cable",
+          "name": "High Temperature Cable"
+        },
+        {
+          "slug": "rubber-cable",
+          "name": "Rubber Cable"
+        },
+        {
+          "slug": "screened-rubber-cable-with-pilots",
+          "name": "Screened Rubber Cable with Pilots"
+        },
+        {
+          "slug": "instrumentation-and-data-cable",
+          "name": "Instrumentation & Data Cable"
+        }
+      ]
+    },
+    {
+      "slug": "cable-accessories",
+      "name": "Cable Accessories",
+      "description": "Cable entry systems, grommets, IP68 conduit and fittings for industrial cable management.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "flexible-ip68-conduit",
+          "name": "Flexible IP68 Conduit"
+        },
+        {
+          "slug": "conduit-accessories",
+          "name": "Conduit Accessories"
+        },
+        {
+          "slug": "cable-grommets-entry-systems",
+          "name": "Cable Grommets / Entry Systems"
+        }
+      ]
+    },
+    {
+      "slug": "connectors",
+      "name": "Connectors",
+      "description": "IP67 industrial plugs and sockets, Powerlock and multipole connectors for power and control.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "industrial-plugs-and-sockets-powerlock",
+          "name": "Industrial Plugs & Sockets / Powerlock"
+        },
+        {
+          "slug": "multipole-connectors",
+          "name": "Multipole Connectors"
+        }
+      ]
+    },
+    {
+      "slug": "control-and-integration",
+      "name": "Control & Integration",
+      "description": "Terminals, power supplies, surge protection, governors and actuators for control panels.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "terminals",
+          "name": "Terminals"
+        },
+        {
+          "slug": "terminal-accessories",
+          "name": "Terminal Accessories"
+        },
+        {
+          "slug": "power-supplies",
+          "name": "Power Supplies"
+        },
+        {
+          "slug": "governors-and-actuators",
+          "name": "Governors & Actuators"
+        },
+        {
+          "slug": "surge-protectors",
+          "name": "Surge Protectors"
+        }
+      ]
+    },
+    {
+      "slug": "consumer-units",
+      "name": "Consumer Units",
+      "description": "IP65 plastic consumer units and enclosures for industrial and outdoor distribution.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "ip65-plastic-consumer-units",
+          "name": "IP65 Plastic Consumer Units"
+        }
+      ]
+    },
+    {
+      "slug": "mining-specialty",
+      "name": "Mining / Specialty",
+      "description": "Mining-standard enclosures, battery isolation, current transformers and specialty fusing.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "battery-current-transformer-and-fusing",
+          "name": "Battery, Current Transformer & Fusing"
+        },
+        {
+          "slug": "ip65-mining-standard-enclosures",
+          "name": "IP65 Mining Standard Enclosures"
+        }
+      ]
+    },
+    {
+      "slug": "renewable-energy",
+      "name": "Renewable Energy",
+      "description": "Solar cable, MC4 connectors, DC protection, clips, ties, panels and harmonic filters.",
+      "image": "/assets/9bebd26e-eeae-46d3-9340-a391fba175c3.jpg",
+      "subcategories": [
+        {
+          "slug": "solar-cable",
+          "name": "Solar Cable"
+        },
+        {
+          "slug": "cable-ties",
+          "name": "Cable Ties"
+        },
+        {
+          "slug": "cable-clips",
+          "name": "Cable Clips"
+        },
+        {
+          "slug": "solar-connectors-tooling",
+          "name": "Solar Connectors / Tooling"
+        },
+        {
+          "slug": "fusing-dc-circuit-breakers",
+          "name": "Fusing / DC Circuit Breakers"
+        },
+        {
+          "slug": "dc-circuit-breakers",
+          "name": "DC Circuit Breakers"
+        },
+        {
+          "slug": "solar-panels-and-regulators",
+          "name": "Solar Panels & Regulators"
+        },
+        {
+          "slug": "harmonic-filters-and-line-reactors",
+          "name": "Harmonic Filters & Line Reactors"
+        }
+      ]
+    }
+  ],
+  "products": [
+    {
+      "slug": "oc5g25",
+      "partNo": "OC5G25",
+      "name": "Orange Circular Power Cable",
+      "description": "25mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g35",
+      "partNo": "OC5G35",
+      "name": "Orange Circular Power Cable",
+      "description": "35mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc7g1-5",
+      "partNo": "OC7G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 6 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc11g1-5",
+      "partNo": "OC11G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 10 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc16g1-5",
+      "partNo": "OC16G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 15 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc21g1-5",
+      "partNo": "OC21G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 20 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc7g2-5",
+      "partNo": "OC7G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 6 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc11g2-5",
+      "partNo": "OC11G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 10 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc16g2-5",
+      "partNo": "OC16G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 15 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g6",
+      "partNo": "OC4G6",
+      "name": "Orange Circular Power Cable",
+      "description": "6mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g10",
+      "partNo": "OC4G10",
+      "name": "Orange Circular Power Cable",
+      "description": "10mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g16",
+      "partNo": "OC4G16",
+      "name": "Orange Circular Power Cable",
+      "description": "16mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g1-5",
+      "partNo": "OC5G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g2-5",
+      "partNo": "OC5G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g4",
+      "partNo": "OC5G4",
+      "name": "Orange Circular Power Cable",
+      "description": "4mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g6",
+      "partNo": "OC5G6",
+      "name": "Orange Circular Power Cable",
+      "description": "6mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g10",
+      "partNo": "OC5G10",
+      "name": "Orange Circular Power Cable",
+      "description": "10mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc5g16",
+      "partNo": "OC5G16",
+      "name": "Orange Circular Power Cable",
+      "description": "16mm 4 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g1-5",
+      "partNo": "OC3G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g2-5",
+      "partNo": "OC3G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g4",
+      "partNo": "OC3G4",
+      "name": "Orange Circular Power Cable",
+      "description": "4mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g6",
+      "partNo": "OC3G6",
+      "name": "Orange Circular Power Cable",
+      "description": "6mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g10",
+      "partNo": "OC3G10",
+      "name": "Orange Circular Power Cable",
+      "description": "10mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc3g16",
+      "partNo": "OC3G16",
+      "name": "Orange Circular Power Cable",
+      "description": "16mm 2 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g1-5",
+      "partNo": "OC4G1.5",
+      "name": "Orange Circular Power Cable",
+      "description": "1.5mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g2-5",
+      "partNo": "OC4G2.5",
+      "name": "Orange Circular Power Cable",
+      "description": "2.5mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "oc4g4",
+      "partNo": "OC4G4",
+      "name": "Orange Circular Power Cable",
+      "description": "4mm 3 Core + Earth Orange CIRC 0.6/1kV",
+      "categorySlug": "cable",
+      "subcategorySlug": "orange-circular-power-cable"
+    },
+    {
+      "slug": "fr3g2-5r",
+      "partNo": "FR3G2.5R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "2.5mm 2C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g2-5r",
+      "partNo": "FR5G2.5R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "2.5mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g4r",
+      "partNo": "FR5G4R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "4mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g6r",
+      "partNo": "FR5G6R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "6mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g10r",
+      "partNo": "FR5G10R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "10mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g16r",
+      "partNo": "FR5G16R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "16mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr5g25r",
+      "partNo": "FR5G25R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "25mm 4C+E flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x16r",
+      "partNo": "FR1X16R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "16mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x25r",
+      "partNo": "FR1X25R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "25mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x35r",
+      "partNo": "FR1X35R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "35mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x50r",
+      "partNo": "FR1X50R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "50mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x70r",
+      "partNo": "FR1X70R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "70mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x95r",
+      "partNo": "FR1X95R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "95mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x120r",
+      "partNo": "FR1X120R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "120mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x150r",
+      "partNo": "FR1X150R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "150mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x185r",
+      "partNo": "FR1X185R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "185mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x240r",
+      "partNo": "FR1X240R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "240mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x300r",
+      "partNo": "FR1X300R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "300mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "fr1x400r",
+      "partNo": "FR1X400R",
+      "name": "FR3013 Flexible Fire Rated Power Cable",
+      "description": "400mm single-core flexible fire rated cable, red",
+      "categorySlug": "cable",
+      "subcategorySlug": "fire-rated-cable"
+    },
+    {
+      "slug": "g-020250",
+      "partNo": "G-020250",
+      "name": "Type 241.1 Reeling & Trailing Cable",
+      "description": "3x6 Type 241.1; suitable for underground coal mining.",
+      "categorySlug": "cable",
+      "subcategorySlug": "mining-cable"
+    },
+    {
+      "slug": "g-004834",
+      "partNo": "G-004834",
+      "name": "Type 241.1 Reeling & Trailing Cable",
+      "description": "3x35 Type 241.1; suitable for underground coal mining.",
+      "categorySlug": "cable",
+      "subcategorySlug": "mining-cable"
+    },
+    {
+      "slug": "g-023336",
+      "partNo": "G-023336",
+      "name": "Type 241.1 Reeling & Trailing Cable",
+      "description": "3x50 Type 241.1; suitable for underground coal mining.",
+      "categorySlug": "cable",
+      "subcategorySlug": "mining-cable"
+    },
+    {
+      "slug": "hf1x0-5bk",
+      "partNo": "HF1X0.5BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5be",
+      "partNo": "HF1X0.5BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5bn",
+      "partNo": "HF1X0.5BN",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Brown; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5rd",
+      "partNo": "HF1X0.5RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5we",
+      "partNo": "HF1X0.5WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5gy",
+      "partNo": "HF1X0.5GY",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Grey; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5vt",
+      "partNo": "HF1X0.5VT",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Violet; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5pk",
+      "partNo": "HF1X0.5PK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Pink; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5oe",
+      "partNo": "HF1X0.5OE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Orange; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-5gn-yw",
+      "partNo": "HF1X0.5GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.5mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75bk",
+      "partNo": "HF1X0.75BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75be",
+      "partNo": "HF1X0.75BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75bn",
+      "partNo": "HF1X0.75BN",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Brown; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75rd",
+      "partNo": "HF1X0.75RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75we",
+      "partNo": "HF1X0.75WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75gy",
+      "partNo": "HF1X0.75GY",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Grey; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75vt",
+      "partNo": "HF1X0.75VT",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Violet; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75pk",
+      "partNo": "HF1X0.75PK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Pink; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75oe",
+      "partNo": "HF1X0.75OE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Orange; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x0-75gn-yw",
+      "partNo": "HF1X0.75GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "0.75mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1bk",
+      "partNo": "HF1X1BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1be",
+      "partNo": "HF1X1BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1bn",
+      "partNo": "HF1X1BN",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Brown; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1rd",
+      "partNo": "HF1X1RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1we",
+      "partNo": "HF1X1WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1gy",
+      "partNo": "HF1X1GY",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Grey; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1vt",
+      "partNo": "HF1X1VT",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Violet; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1pk",
+      "partNo": "HF1X1PK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Pink; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1oe",
+      "partNo": "HF1X1OE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Orange; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1gn-yw",
+      "partNo": "HF1X1GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5bk",
+      "partNo": "HF1X1.5BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5be",
+      "partNo": "HF1X1.5BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5bn",
+      "partNo": "HF1X1.5BN",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Brown; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5rd",
+      "partNo": "HF1X1.5RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5we",
+      "partNo": "HF1X1.5WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5gy",
+      "partNo": "HF1X1.5GY",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Grey; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5vt",
+      "partNo": "HF1X1.5VT",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Violet; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5pk",
+      "partNo": "HF1X1.5PK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Pink; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5oe",
+      "partNo": "HF1X1.5OE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Orange; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x1-5gn-yw",
+      "partNo": "HF1X1.5GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "1.5mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5bk",
+      "partNo": "HF1X2.5BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5be",
+      "partNo": "HF1X2.5BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5bn",
+      "partNo": "HF1X2.5BN",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Brown; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5rd",
+      "partNo": "HF1X2.5RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5we",
+      "partNo": "HF1X2.5WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5gy",
+      "partNo": "HF1X2.5GY",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Grey; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5vt",
+      "partNo": "HF1X2.5VT",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Violet; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5pk",
+      "partNo": "HF1X2.5PK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Pink; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5oe",
+      "partNo": "HF1X2.5OE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Orange; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x2-5gn-yw",
+      "partNo": "HF1X2.5GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "2.5mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x4bk",
+      "partNo": "HF1X4BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "4mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x4be",
+      "partNo": "HF1X4BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "4mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x4rd",
+      "partNo": "HF1X4RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "4mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x4we",
+      "partNo": "HF1X4WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "4mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x4gn-yw",
+      "partNo": "HF1X4GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "4mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x6bk",
+      "partNo": "HF1X6BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "6mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x6be",
+      "partNo": "HF1X6BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "6mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x6rd",
+      "partNo": "HF1X6RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "6mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x6we",
+      "partNo": "HF1X6WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "6mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x6gn-yw",
+      "partNo": "HF1X6GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "6mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x10bk",
+      "partNo": "HF1X10BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "10mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x10be",
+      "partNo": "HF1X10BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "10mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x10rd",
+      "partNo": "HF1X10RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "10mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x10we",
+      "partNo": "HF1X10WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "10mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x10gn-yw",
+      "partNo": "HF1X10GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "10mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x16bk",
+      "partNo": "HF1X16BK",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "16mm flexible Black; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x16be",
+      "partNo": "HF1X16BE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "16mm flexible Blue; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x16rd",
+      "partNo": "HF1X16RD",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "16mm flexible Red; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x16we",
+      "partNo": "HF1X16WE",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "16mm flexible White; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x16gn-yw",
+      "partNo": "HF1X16GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "16mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x25gn-yw",
+      "partNo": "HF1X25GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "25mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x35gn-yw",
+      "partNo": "HF1X35GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "35mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x50gn-yw",
+      "partNo": "HF1X50GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "50mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x70gn-yw",
+      "partNo": "HF1X70GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "70mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x95gn-yw",
+      "partNo": "HF1X95GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "95mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "hf1x120gn-yw",
+      "partNo": "HF1X120GN/YW",
+      "name": "110°C Flexible Halogen-Free Building Wire",
+      "description": "120mm flexible Green/Yellow; AS/NZS 110°C halogen-free, low-smoke, flame-retardant and UV-resistant cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "flexible-building-wire"
+    },
+    {
+      "slug": "cc5g0-5",
+      "partNo": "CC5G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc7g0-5",
+      "partNo": "CC7G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 6C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc10g0-5",
+      "partNo": "CC10G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 9C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc12g0-5",
+      "partNo": "CC12G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 11C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc18g0-5",
+      "partNo": "CC18G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 17C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc25g0-5",
+      "partNo": "CC25G0.5",
+      "name": "Flexible Control Cable",
+      "description": "0.5mm 24C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3g0-75",
+      "partNo": "CC3G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 2C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc4g0-75",
+      "partNo": "CC4G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 3C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc5g0-75",
+      "partNo": "CC5G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc7g0-75",
+      "partNo": "CC7G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 6C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc10g0-75",
+      "partNo": "CC10G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 9C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc12g0-75",
+      "partNo": "CC12G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 11C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc18g0-75",
+      "partNo": "CC18G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 17C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc25g0-75",
+      "partNo": "CC25G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 24C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc34g0-75",
+      "partNo": "CC34G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 33C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc50g0-75",
+      "partNo": "CC50G0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 49C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3g1",
+      "partNo": "CC3G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 2C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc4g1",
+      "partNo": "CC4G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 3C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc5g1",
+      "partNo": "CC5G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc7g1",
+      "partNo": "CC7G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 6C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc9g1",
+      "partNo": "CC9G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 8C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc12g1",
+      "partNo": "CC12G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 11C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc18g1",
+      "partNo": "CC18G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 17C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc20g1",
+      "partNo": "CC20G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 19C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc25g1",
+      "partNo": "CC25G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 24C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc36g1",
+      "partNo": "CC36G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 35C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc41g1",
+      "partNo": "CC41G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 40C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc50g1",
+      "partNo": "CC50G1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 49C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3g1-5",
+      "partNo": "CC3G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 2C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc4g1-5",
+      "partNo": "CC4G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 3C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc5g1-5",
+      "partNo": "CC5G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc7g1-5",
+      "partNo": "CC7G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 6C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc9g1-5",
+      "partNo": "CC9G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 8C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc12g1-5",
+      "partNo": "CC12G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 11C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc18g1-5",
+      "partNo": "CC18G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 17C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc21g1-5",
+      "partNo": "CC21G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 20C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc25g1-5",
+      "partNo": "CC25G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 24C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc34g1-5",
+      "partNo": "CC34G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 33C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc50g1-5",
+      "partNo": "CC50G1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 49C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3g2-5",
+      "partNo": "CC3G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 2C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc4g2-5",
+      "partNo": "CC4G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 3C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc5g2-5",
+      "partNo": "CC5G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc7g2-5",
+      "partNo": "CC7G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 6C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc12g2-5",
+      "partNo": "CC12G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 11C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc18g2-5",
+      "partNo": "CC18G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 17C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc25g2-5",
+      "partNo": "CC25G2.5",
+      "name": "Flexible Control Cable",
+      "description": "2.5mm 24C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc4g4",
+      "partNo": "CC4G4",
+      "name": "Flexible Control Cable",
+      "description": "4mm 3C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc5g6",
+      "partNo": "CC5G6",
+      "name": "Flexible Control Cable",
+      "description": "6mm 4C+E Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc2x0-75",
+      "partNo": "CC2X0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 2C Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3x0-75",
+      "partNo": "CC3X0.75",
+      "name": "Flexible Control Cable",
+      "description": "0.75mm 3C Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc2x1",
+      "partNo": "CC2X1",
+      "name": "Flexible Control Cable",
+      "description": "1mm 2C Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc2x1-5",
+      "partNo": "CC2X1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 2C Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "cc3x1-5",
+      "partNo": "CC3X1.5",
+      "name": "Flexible Control Cable",
+      "description": "1.5mm 3C Flexible Control Cable Grey",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "23354",
+      "partNo": "23354",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "12G1mm JZ-500 PUR",
+      "categorySlug": "cable",
+      "subcategorySlug": "control-cable"
+    },
+    {
+      "slug": "16395",
+      "partNo": "16395",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "4G1.5mm F-CY-JZ EMC PVC Grey Control",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc12g0-5cy",
+      "partNo": "CC12G0.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "0.5mm 11C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc2x0-75cy",
+      "partNo": "CC2X0.75CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "0.75mm 2C Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc4g1cy",
+      "partNo": "CC4G1CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1mm 3C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc12g1cy",
+      "partNo": "CC12G1CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1mm 11C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc25g1cy",
+      "partNo": "CC25G1CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1mm 24C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc7g1-5cy",
+      "partNo": "CC7G1.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1.5mm 6C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc18g1-5cy",
+      "partNo": "CC18G1.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1.5mm 17C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc25g1-5cy",
+      "partNo": "CC25G1.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "1.5mm 24C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc3g2-5cy",
+      "partNo": "CC3G2.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "2.5mm 2C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "cc7g2-5cy",
+      "partNo": "CC7G2.5CY",
+      "name": "EMC / Polyurethane Control Cable",
+      "description": "2.5mm 6C+E Screened Control Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-control-cable"
+    },
+    {
+      "slug": "pc4g70cy",
+      "partNo": "PC4G70CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "70mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g95cy",
+      "partNo": "PC4G95CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "95mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc5g4cy",
+      "partNo": "PC5G4CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "4mm 4C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc5g6cy",
+      "partNo": "PC5G6CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "6mm 4C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g6cy",
+      "partNo": "PC4G6CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "6mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g10cy",
+      "partNo": "PC4G10CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "10mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g16cy",
+      "partNo": "PC4G16CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "16mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g25cy",
+      "partNo": "PC4G25CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "25mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g35cy",
+      "partNo": "PC4G35CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "35mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g50cy",
+      "partNo": "PC4G50CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "50mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc3g1-5cy",
+      "partNo": "PC3G1.5CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "1.5mm 2C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc3g2-5cy",
+      "partNo": "PC3G2.5CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "2.5mm 2C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g1cy",
+      "partNo": "PC4G1CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "1mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g1-5cy",
+      "partNo": "PC4G1.5CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "1.5mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g2-5cy",
+      "partNo": "PC4G2.5CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "2.5mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "pc4g4cy",
+      "partNo": "PC4G4CY",
+      "name": "Y-CY-JB VSD EMC Compliant Screened Power Cable",
+      "description": "4mm 3C+E EMC Power Cable Screened",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-power-cable"
+    },
+    {
+      "slug": "81448",
+      "partNo": "81448",
+      "name": "Profibus L2 Drag Chain Cable",
+      "description": "1X2X0.64mm Profibus L2 drag chain cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "803387",
+      "partNo": "803387",
+      "name": "Industrial Ethernet HELUKAT 250S",
+      "description": "4-pair Cat.6 drag chain PUR cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "82839",
+      "partNo": "82839",
+      "name": "Industrial Ethernet HELUKAT 100S",
+      "description": "4-pair Cat.5E drag chain PUR cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "800684",
+      "partNo": "800684",
+      "name": "DeviceNet Thin (Drop)",
+      "description": "DeviceNet thin drop PVC grey cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "75009",
+      "partNo": "75009",
+      "name": "THERMFLEX 180 EWKF",
+      "description": "3G2.5mm silicone flexible cable for harsh environments",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "23028",
+      "partNo": "23028",
+      "name": "SIHF",
+      "description": "3G2.5mm 180°C flexible silicone control cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "80267",
+      "partNo": "80267",
+      "name": "Profibus",
+      "description": "1X2X0.64mm Profibus L2 drag chain cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-high-temperature-cable"
+    },
+    {
+      "slug": "industrial-ethernet-devicenet",
+      "partNo": null,
+      "name": "Industrial Ethernet / DeviceNet",
+      "description": "Industrial standard Cat.5e, DeviceNet and high-flexibility bus cable options are listed in the catalogue.",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-cable"
+    },
+    {
+      "slug": "devicenet-bus",
+      "partNo": null,
+      "name": "DeviceNet Bus",
+      "description": "DeviceNet cables for highly flexible/drag-chain and fixed applications.",
+      "categorySlug": "cable",
+      "subcategorySlug": "bus-system-cable"
+    },
+    {
+      "slug": "thermflex-180-ewkf",
+      "partNo": null,
+      "name": "THERMFLEX® 180 EWKF",
+      "description": "Silicone flexible power and control cable for harsh environmental applications.",
+      "categorySlug": "cable",
+      "subcategorySlug": "high-temperature-cable"
+    },
+    {
+      "slug": "rb2x1",
+      "partNo": "RB2X1",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "2X1 H07RN-F",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb2x1-5",
+      "partNo": "RB2X1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "2X1.5 H07RN-F",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb2x2-5",
+      "partNo": "RB2X2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "2X2.5 H07RN-F",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g1",
+      "partNo": "RB3G1",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G1 H07RN-F (2C+E 1mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g1-5",
+      "partNo": "RB3G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G1.5 H07RN-F (2C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g2-5",
+      "partNo": "RB3G2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G2.5 H07RN-F (2C+E 2.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g4",
+      "partNo": "RB3G4",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G4 H07RN-F (2C+E 4mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g6",
+      "partNo": "RB3G6",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G6 H07RN-F (2C+E 6mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g10",
+      "partNo": "RB3G10",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G10 H07RN-F (2C+E 10mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb3g16",
+      "partNo": "RB3G16",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "3G16 H07RN-F (2C+E 16mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g1",
+      "partNo": "RB4G1",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G1 H07RN-F (3C+E 1mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g1-5",
+      "partNo": "RB4G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G1.5 H07RN-F (3C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g2-5",
+      "partNo": "RB4G2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G2.5 H07RN-F (3C+E 2.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g4",
+      "partNo": "RB4G4",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G4 H07RN-F (3C+E 4mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g6",
+      "partNo": "RB4G6",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G6 H07RN-F (3C+E 6mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g10",
+      "partNo": "RB4G10",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G10 H07RN-F (3C+E 10mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g16",
+      "partNo": "RB4G16",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G16 H07RN-F (3C+E 16mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g25",
+      "partNo": "RB4G25",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G25 H07RN-F (3C+E 25mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g35",
+      "partNo": "RB4G35",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G35 H07RN-F (3C+E 35mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g50",
+      "partNo": "RB4G50",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G50 H07RN-F (3C+E 50mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g70",
+      "partNo": "RB4G70",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G70 H07RN-F (3C+E 70mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g95",
+      "partNo": "RB4G95",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G95 H07RN-F (3C+E 95mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g120",
+      "partNo": "RB4G120",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G120 H07RN-F (3C+E 120mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb4g185",
+      "partNo": "RB4G185",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "4G185 H07RN-F (3C+E 185mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g1-5",
+      "partNo": "RB5G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G1.5 H07RN-F (4C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g2-5",
+      "partNo": "RB5G2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G2.5 H07RN-F (4C+E 2.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g4",
+      "partNo": "RB5G4",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G4 H07RN-F (4C+E 4mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g6",
+      "partNo": "RB5G6",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G6 H07RN-F (4C+E 6mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g10",
+      "partNo": "RB5G10",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G10 H07RN-F (4C+E 10mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g16",
+      "partNo": "RB5G16",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G16 H07RN-F (4C+E 16mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g25",
+      "partNo": "RB5G25",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G25 H07RN-F (4C+E 25mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g35",
+      "partNo": "RB5G35",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G35 H07RN-F (4C+E 35mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g50",
+      "partNo": "RB5G50",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G50 H07RN-F (4C+E 50mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g70",
+      "partNo": "RB5G70",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G70 H07RN-F (4C+E 70mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g95",
+      "partNo": "RB5G95",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G95 H07RN-F (4C+E 95mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb5g120",
+      "partNo": "RB5G120",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "5G120 H07RN-F (4C+E 120mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb7g1-5",
+      "partNo": "RB7G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "7G1.5 H07RN-F (6C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb7g2-5",
+      "partNo": "RB7G2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "7G2.5 H07RN-F (6C+E 2.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb12g1-5",
+      "partNo": "RB12G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "12G1.5 H07RN-F (11C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb12g2-5",
+      "partNo": "RB12G2.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "12G2.5 H07RN-F (11C+E 2.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb18g1-5",
+      "partNo": "RB18G1.5",
+      "name": "H07RN-F Multicore Rubber Power & Control Cable",
+      "description": "18G1.5 H07RN-F (17C+E 1.5mm)",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x16",
+      "partNo": "RB1X16",
+      "name": "H07RN-F Single Core",
+      "description": "1X16 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x25",
+      "partNo": "RB1X25",
+      "name": "H07RN-F Single Core",
+      "description": "1X25 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x35",
+      "partNo": "RB1X35",
+      "name": "H07RN-F Single Core",
+      "description": "1X35 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x50",
+      "partNo": "RB1X50",
+      "name": "H07RN-F Single Core",
+      "description": "1X50 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x70",
+      "partNo": "RB1X70",
+      "name": "H07RN-F Single Core",
+      "description": "1X70 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x95",
+      "partNo": "RB1X95",
+      "name": "H07RN-F Single Core",
+      "description": "1X95 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x120",
+      "partNo": "RB1X120",
+      "name": "H07RN-F Single Core",
+      "description": "1X120 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x150",
+      "partNo": "RB1X150",
+      "name": "H07RN-F Single Core",
+      "description": "1X150 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x185",
+      "partNo": "RB1X185",
+      "name": "H07RN-F Single Core",
+      "description": "1X185 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "rb1x240",
+      "partNo": "RB1X240",
+      "name": "H07RN-F Single Core",
+      "description": "1X240 H07RN-F single-core rubber power and control cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x6",
+      "partNo": "3.3KV1X6",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "6mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x10",
+      "partNo": "3.3KV1X10",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "10mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x16",
+      "partNo": "3.3KV1X16",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "16mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x25",
+      "partNo": "3.3KV1X25",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "25mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x35",
+      "partNo": "3.3KV1X35",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "35mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x50",
+      "partNo": "3.3KV1X50",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "50mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x70",
+      "partNo": "3.3KV1X70",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "70mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x95",
+      "partNo": "3.3KV1X95",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "95mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x120",
+      "partNo": "3.3KV1X120",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "120mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "3-3kv1x150",
+      "partNo": "3.3KV1X150",
+      "name": "3.3kV 110°C Single Core SDI",
+      "description": "150mm² NSGAFOU 3.3kV 110°C highly flexible rubber cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "rubber-cable"
+    },
+    {
+      "slug": "a008887",
+      "partNo": "A008887",
+      "name": "H07RN-F Screened Rubber Cable with Pilots",
+      "description": "4G16 + 4x1.5 Pilots Aristoflex Plus Scrn",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-rubber-cable-with-pilots"
+    },
+    {
+      "slug": "a008784",
+      "partNo": "A008784",
+      "name": "H07RN-F Screened Rubber Cable with Pilots",
+      "description": "4G25 + 4x1.5 Pilots Aristoflex Plus Scrn",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-rubber-cable-with-pilots"
+    },
+    {
+      "slug": "a008780",
+      "partNo": "A008780",
+      "name": "H07RN-F Screened Rubber Cable with Pilots",
+      "description": "4G35 + 4x2.5 Pilots Aristoflex Plus Scrn",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-rubber-cable-with-pilots"
+    },
+    {
+      "slug": "a008785",
+      "partNo": "A008785",
+      "name": "H07RN-F Screened Rubber Cable with Pilots",
+      "description": "4G50 + 4x2.5 Pilots Aristoflex Plus Scrn",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-rubber-cable-with-pilots"
+    },
+    {
+      "slug": "a008786",
+      "partNo": "A008786",
+      "name": "H07RN-F Screened Rubber Cable with Pilots",
+      "description": "4G70 + 4x2.5 Pilots Aristoflex Plus Scrn",
+      "categorySlug": "cable",
+      "subcategorySlug": "screened-rubber-cable-with-pilots"
+    },
+    {
+      "slug": "ins1p0-5csbk",
+      "partNo": "INS1P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "1pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins2p0-5csbk",
+      "partNo": "INS2P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "2pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins3p0-5csbk",
+      "partNo": "INS3P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "3pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins4p0-5csbk",
+      "partNo": "INS4P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "4pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins6p0-5csbk",
+      "partNo": "INS6P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "6pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins8p0-5csbk",
+      "partNo": "INS8P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "8pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins12p0-5csbk",
+      "partNo": "INS12P0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "12pr 0.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins1p1csbk",
+      "partNo": "INS1P1CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "1pr 1mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins1p1-5csbk",
+      "partNo": "INS1P1.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "1pr 1.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins2p1-5csbk",
+      "partNo": "INS2P1.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "2pr 1.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins4p1-5csbk",
+      "partNo": "INS4P1.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "4pr 1.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins6p1-5csbk",
+      "partNo": "INS6P1.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "6pr 1.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins12p1-5csbk",
+      "partNo": "INS12P1.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "12pr 1.5mm Overall Screened Instrumentation Cable Black",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins2p0-5escsbk",
+      "partNo": "INS2P0.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "2pr 0.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins4p0-5escsbk",
+      "partNo": "INS4P0.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "4pr 0.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins6p0-5escsbk",
+      "partNo": "INS6P0.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "6pr 0.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins12p0-5escsbk",
+      "partNo": "INS12P0.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "12pr 0.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins2p1-5escsbk",
+      "partNo": "INS2P1.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "2pr 1.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins4p1-5escsbk",
+      "partNo": "INS4P1.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "4pr 1.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins6p1-5escsbk",
+      "partNo": "INS6P1.5ESCSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "6pr 1.5mm Individually & Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ins1tr0-5csbk",
+      "partNo": "INS1TR0.5CSBK",
+      "name": "Instrumentation / Data Cable",
+      "description": "1 Triad 0.5mm Overall Screened Instrumentation Cable",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "17001",
+      "partNo": "17001",
+      "name": "Instrumentation / Data Cable",
+      "description": "2X2X0.5mm PAAR-TRONIC-CY LiY-CY(TP)",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "17003",
+      "partNo": "17003",
+      "name": "Instrumentation / Data Cable",
+      "description": "4X2X0.5mm PAAR-TRONIC-CY LiY-CY(TP)",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "16002",
+      "partNo": "16002",
+      "name": "TRONIC-CY (LiY-CY)",
+      "description": "2X0.50mm flexible screened multicore data cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ralos-inst",
+      "partNo": null,
+      "name": "RALOS INST",
+      "description": "High-temperature PVC V90HT overall screened instrumentation cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "ralos-inst-individually-screened",
+      "partNo": null,
+      "name": "RALOS INST Individually Screened",
+      "description": "High-temperature PVC V90HT overall and individually screened instrumentation cable.",
+      "categorySlug": "cable",
+      "subcategorySlug": "instrumentation-and-data-cable"
+    },
+    {
+      "slug": "sc1c4-1000",
+      "partNo": "SC1C4-1000",
+      "name": "DC Solar Cable",
+      "description": "1X4mm SDI Solar IEC 62930 (1000m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "sc1c6-500",
+      "partNo": "SC1C6-500",
+      "name": "DC Solar Cable",
+      "description": "1X6mm SDI Solar IEC 62930 (100m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "sc1c6-1000",
+      "partNo": "SC1C6-1000",
+      "name": "DC Solar Cable",
+      "description": "1X6mm SDI Solar IEC 62930 (1000m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "sc1c10-500",
+      "partNo": "SC1C10-500",
+      "name": "DC Solar Cable",
+      "description": "1X10mm SDI Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc1c16-1000",
+      "partNo": "RC1C16-1000",
+      "name": "DC Solar Cable",
+      "description": "1x16mm SDI Solar IEC 62930 (1000m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc1c25-500",
+      "partNo": "RC1C25-500",
+      "name": "DC Solar Cable",
+      "description": "1x25mm SDI Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc1c35-500",
+      "partNo": "RC1C35-500",
+      "name": "DC Solar Cable",
+      "description": "1x35mm SDI Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c4-100",
+      "partNo": "RC2C4-100",
+      "name": "DC Solar Cable",
+      "description": "2x4mm TWIN Solar IEC 62930 (100m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c4-500",
+      "partNo": "RC2C4-500",
+      "name": "DC Solar Cable",
+      "description": "2x4mm TWIN Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c6-100",
+      "partNo": "RC2C6-100",
+      "name": "DC Solar Cable",
+      "description": "2x6mm TWIN Solar IEC 62930 (100m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c6-500",
+      "partNo": "RC2C6-500",
+      "name": "DC Solar Cable",
+      "description": "2x6mm TWIN Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c10-100",
+      "partNo": "RC2C10-100",
+      "name": "DC Solar Cable",
+      "description": "2x10mm TWIN Solar IEC 62930 (100m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "rc2c10-500",
+      "partNo": "RC2C10-500",
+      "name": "DC Solar Cable",
+      "description": "2x10mm TWIN Solar IEC 62930 (500m)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-cable"
+    },
+    {
+      "slug": "ts1-4-46200-316c",
+      "partNo": "TS1-4-46200-316C",
+      "name": "Solar / Industrial Cable Tie",
+      "description": "200mm x 4.6mm, 316 grade stainless steel, black polyester coated",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-ties"
+    },
+    {
+      "slug": "ts1-4-46360-316c",
+      "partNo": "TS1-4-46360-316C",
+      "name": "Solar / Industrial Cable Tie",
+      "description": "360mm x 4.6mm, 316 grade stainless steel, black polyester coated",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-ties"
+    },
+    {
+      "slug": "ts1-4-79200-316c",
+      "partNo": "TS1-4-79200-316C",
+      "name": "Solar / Industrial Cable Tie",
+      "description": "200mm x 7.9mm, 316 grade stainless steel, black polyester coated",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-ties"
+    },
+    {
+      "slug": "ts1-4-79360-316c",
+      "partNo": "TS1-4-79360-316C",
+      "name": "Solar / Industrial Cable Tie",
+      "description": "360mm x 7.9mm, 316 grade stainless steel, black polyester coated",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-ties"
+    },
+    {
+      "slug": "ht-338",
+      "partNo": "HT-338",
+      "name": "Solar / Industrial Cable Tie",
+      "description": "Cable Tie Gun",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-ties"
+    },
+    {
+      "slug": "acc",
+      "partNo": "ACC",
+      "name": "Cable Clip",
+      "description": "Stainless Steel Cable Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "accpv",
+      "partNo": "ACCPV",
+      "name": "Cable Clip",
+      "description": "Stainless Steel Cable Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "acc-r4",
+      "partNo": "ACC-R4",
+      "name": "Cable Clip",
+      "description": "ACC-R4 Cable Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "acc-fpv90",
+      "partNo": "ACC-FPV90",
+      "name": "Cable Clip",
+      "description": "2 Wire Frame Management Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "acc-f90-1",
+      "partNo": "ACC-F90-1",
+      "name": "Cable Clip",
+      "description": "1 Wire 90 Degree Management Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "acc-f4f",
+      "partNo": "ACC-F4F",
+      "name": "Cable Clip",
+      "description": "4 Wire Frame Management Clip (PK=100)",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "cable-clips"
+    },
+    {
+      "slug": "pv-azb4",
+      "partNo": "PV-AZB4",
+      "name": "MC4 Branch Socket",
+      "description": "Genuine MC4 branch connector system.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-azs4",
+      "partNo": "PV-AZS4",
+      "name": "MC4 Branch Plug",
+      "description": "Genuine MC4 branch connector system.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-adbp4",
+      "partNo": "PV-ADBP4",
+      "name": "Female Panel Receptacle",
+      "description": "Genuine MC4 panel receptacle.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-adsp4",
+      "partNo": "PV-ADSP4",
+      "name": "Male Panel Receptacle",
+      "description": "Genuine MC4 panel receptacle.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-2m",
+      "partNo": "XPMC4-4/2M",
+      "name": "MC4 Pre-assembled Lead 4mm², 2m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-2m",
+      "partNo": "XPMC4-6/2M",
+      "name": "MC4 Pre-assembled Lead 6mm², 2m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-5m",
+      "partNo": "XPMC4-4/5M",
+      "name": "MC4 Pre-assembled Lead 4mm², 5m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-5m",
+      "partNo": "XPMC4-6/5M",
+      "name": "MC4 Pre-assembled Lead 6mm², 5m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-8m",
+      "partNo": "XPMC4-4/8M",
+      "name": "MC4 Pre-assembled Lead 4mm², 8m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-8m",
+      "partNo": "XPMC4-6/8M",
+      "name": "MC4 Pre-assembled Lead 6mm², 8m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-10m",
+      "partNo": "XPMC4-4/10M",
+      "name": "MC4 Pre-assembled Lead 4mm², 10m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-10m",
+      "partNo": "XPMC4-6/10M",
+      "name": "MC4 Pre-assembled Lead 6mm², 10m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-12m",
+      "partNo": "XPMC4-4/12M",
+      "name": "MC4 Pre-assembled Lead 4mm², 12m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-12m",
+      "partNo": "XPMC4-6/12M",
+      "name": "MC4 Pre-assembled Lead 6mm², 12m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-4-15m",
+      "partNo": "XPMC4-4/15M",
+      "name": "MC4 Pre-assembled Lead 4mm², 15m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xpmc4-6-15m",
+      "partNo": "XPMC4-6/15M",
+      "name": "MC4 Pre-assembled Lead 6mm², 15m",
+      "description": "EN50521 compliant IP68, 1500V DC MC4 pre-assembled lead.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "xp5442pkit",
+      "partNo": "XP5442PKIT",
+      "name": "Slip Base Lighting Connector Kit",
+      "description": "IP65 water-seal connector for slip-base lighting columns.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-0716",
+      "partNo": "32.0716",
+      "name": "MC4 Safety / Accessory",
+      "description": "Safety lock clip / accessory for female connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-0717",
+      "partNo": "32.0717",
+      "name": "MC4 Safety / Accessory",
+      "description": "Safety lock clip / accessory for male connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6024",
+      "partNo": "32.6024",
+      "name": "MC4 PV-MS Spanner",
+      "description": "MC4 connector spanner.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6058",
+      "partNo": "32.6058",
+      "name": "MC4 EVO 2 PV-MS Spanner",
+      "description": "MC4 EVO 2 connector spanner.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6066",
+      "partNo": "32.6066",
+      "name": "MC4 EVO 2 Unlocking Tool",
+      "description": "Unlocking tool for MC4 EVO 2.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6027",
+      "partNo": "32.6027",
+      "name": "PV-AZM Stripping Pliers",
+      "description": "Stripping pliers for solar cable preparation.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6020-19100",
+      "partNo": "32.6020.19100",
+      "name": "MC4 Crimp Tool",
+      "description": "2.5, 4 and 6mm² crimp tool with locator and insert.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-6025",
+      "partNo": "32.6025",
+      "name": "Low Cost MC4 Crimp Tool",
+      "description": "2.5, 4 and 6mm² crimp tool.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-kbt4",
+      "partNo": "PV-KBT4",
+      "name": "Genuine MC4 Female Connector",
+      "description": "Original MC4 connector system, made in Switzerland.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-kst4",
+      "partNo": "PV-KST4",
+      "name": "Genuine MC4 Male Connector",
+      "description": "Original MC4 connector system, made in Switzerland.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-kbt4-evo-2",
+      "partNo": "PV-KBT4-EVO 2",
+      "name": "Genuine MC4-EVO 2 Female Connector",
+      "description": "IEC 62852 approved, 1500V DC female connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-kst4-evo-2",
+      "partNo": "PV-KST4-EVO 2",
+      "name": "Genuine MC4-EVO 2 Male Connector",
+      "description": "IEC 62852 approved, 1500V DC male connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-adb4-evo-2",
+      "partNo": "PV-ADB4-EVO 2",
+      "name": "MC4-EVO 2 Female Panel Receptacle",
+      "description": "IEC 62852 approved, 1500V DC female panel connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-ads4-evo-2",
+      "partNo": "PV-ADS4-EVO 2",
+      "name": "MC4-EVO 2 Male Panel Receptacle",
+      "description": "IEC 62852 approved, 1500V DC male panel connector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-azb-evo-2",
+      "partNo": "PV-AZB-EVO 2",
+      "name": "MC4-EVO 2 Branch Socket",
+      "description": "IEC 62852 approved branch socket.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-azs-evo-2",
+      "partNo": "PV-AZS-EVO 2",
+      "name": "MC4-EVO 2 Branch Plug",
+      "description": "IEC 62852 approved branch plug.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "32-5280",
+      "partNo": "32.5280",
+      "name": "MC4 Sealing / Accessory",
+      "description": "MC4 sealing accessory listed in the catalogue.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "pv-ssh4",
+      "partNo": "PV-SSH4",
+      "name": "MC4 Lock Clip",
+      "description": "MC4 lock clip.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-connectors-tooling"
+    },
+    {
+      "slug": "1500ilf15",
+      "partNo": "1500ILF15",
+      "name": "1500V DC In-Line Fuse",
+      "description": "15A MC4 lead, 55cm.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "1500ilf20",
+      "partNo": "1500ILF20",
+      "name": "1500V DC In-Line Fuse",
+      "description": "20A MC4 lead, 55cm.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "30f15pv",
+      "partNo": "30F15PV",
+      "name": "GPV Series Fuse",
+      "description": "15A, 1000V DC, 10x38mm gPV fuse.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "30f20pv",
+      "partNo": "30F20PV",
+      "name": "GPV Series Fuse",
+      "description": "20A, 1000V DC, 10x38mm gPV fuse.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n85500",
+      "partNo": "N85500",
+      "name": "Ex9FP Single Pole PV Fuse Holder",
+      "description": "Single-pole PV fuse holder, 1000V DC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n85515",
+      "partNo": "N85515",
+      "name": "Ex9FP Double Pole PV Fuse Holder",
+      "description": "Double-pole PV fuse holder, 1000V DC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "713",
+      "partNo": "713",
+      "name": "Fuse Disconnector",
+      "description": "3-pole fuse disconnector.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "nh00",
+      "partNo": "NH00",
+      "name": "NH Fuse Switch Disconnector",
+      "description": "160A; for stand-alone systems incorporating battery banks.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n86201",
+      "partNo": "N86201",
+      "name": "Auxiliary Contact",
+      "description": "Auxiliary contact 3111.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n28903",
+      "partNo": "N28903",
+      "name": "9MD2B TM DC200",
+      "description": "2P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n26027",
+      "partNo": "N26027",
+      "name": "9MD2B TM DC400",
+      "description": "3P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n28901",
+      "partNo": "N28901",
+      "name": "9MD2B TM DC160",
+      "description": "2P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n28905",
+      "partNo": "N28905",
+      "name": "9MD2B TM DC250",
+      "description": "2P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n28708",
+      "partNo": "N28708",
+      "name": "9MD1B TM DC100",
+      "description": "2P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n28709",
+      "partNo": "N28709",
+      "name": "9MD1B TM DC125",
+      "description": "2P DC MCCB.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "fusing-dc-circuit-breakers"
+    },
+    {
+      "slug": "n84449",
+      "partNo": "N84449",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K10, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84450",
+      "partNo": "N84450",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K16, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84451",
+      "partNo": "N84451",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K20, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84452",
+      "partNo": "N84452",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K25, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84453",
+      "partNo": "N84453",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K32, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84454",
+      "partNo": "N84454",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K40, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84455",
+      "partNo": "N84455",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K50, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84456",
+      "partNo": "N84456",
+      "name": "Ex9BP 2P DC360V Circuit Breaker",
+      "description": "2-pole DC 360V circuit breaker, K63, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84476",
+      "partNo": "N84476",
+      "name": "Ex9BP 4P DC720V Circuit Breaker",
+      "description": "4-pole DC 720V circuit breaker, K16, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "n84479",
+      "partNo": "N84479",
+      "name": "Ex9BP 4P DC720V Circuit Breaker",
+      "description": "4-pole DC 720V circuit breaker, K32, IEC.",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "dc-circuit-breakers"
+    },
+    {
+      "slug": "m13212",
+      "partNo": "M13212",
+      "name": "63A 5P 6H 400V Inline Male Plug IP67",
+      "description": "IP67 industrial inline male plug; IEC 60309-1/60309-2.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "m13225",
+      "partNo": "M13225",
+      "name": "125A 5P 6H 400V PowerTop Xtra Inline Male Plug IP67",
+      "description": "IP67 PowerTop Xtra inline male plug.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "m14212",
+      "partNo": "M14212",
+      "name": "63A 5P 6H 400V Inline Female Socket IP67",
+      "description": "IP67 industrial inline female socket.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "m14225",
+      "partNo": "M14225",
+      "name": "125A 5P 6H 400V PowerTop Xtra Inline Female Socket IP67",
+      "description": "IP67 PowerTop Xtra inline female socket.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nlsegns120m40a",
+      "partNo": "NLSEGNS120M40A",
+      "name": "Powerlock Line Source Earth",
+      "description": "400A, 1000V high-current Powerlock connector, earth.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nlsnbks120m40a",
+      "partNo": "NLSNBKS120M40A",
+      "name": "Powerlock Line Source Black",
+      "description": "400A, 1000V high-current Powerlock connector, black.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nls1rs120m40a",
+      "partNo": "NLS1RS120M40A",
+      "name": "Powerlock Line Source Red",
+      "description": "400A, 1000V high-current Powerlock connector, red.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nls2ws120m40a",
+      "partNo": "NLS2WS120M40A",
+      "name": "Powerlock Line Source White",
+      "description": "400A, 1000V high-current Powerlock connector, white.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nls3bls120m40a",
+      "partNo": "NLS3BLS120M40A",
+      "name": "Powerlock Line Source Blue",
+      "description": "400A, 1000V high-current Powerlock connector, blue.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nldftegns120m40a",
+      "partNo": "NLDFTEGNS120M40A",
+      "name": "Powerlock Line Drain Earth",
+      "description": "400A, 1000V high-current Powerlock connector, earth.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nldftnbks120m40a",
+      "partNo": "NLDFTNBKS120M40A",
+      "name": "Powerlock Line Drain Black",
+      "description": "400A, 1000V high-current Powerlock connector, black.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nldft1rs120m40a",
+      "partNo": "NLDFT1RS120M40A",
+      "name": "Powerlock Line Drain Red",
+      "description": "400A, 1000V high-current Powerlock connector, red.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nldft2ws120m40a",
+      "partNo": "NLDFT2WS120M40A",
+      "name": "Powerlock Line Drain White",
+      "description": "400A, 1000V high-current Powerlock connector, white.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "nldft3bls120m40a",
+      "partNo": "NLDFT3BLS120M40A",
+      "name": "Powerlock Line Drain Blue",
+      "description": "400A, 1000V high-current Powerlock connector, blue.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "industrial-plugs-and-sockets-powerlock"
+    },
+    {
+      "slug": "70-300-1040-0",
+      "partNo": "70.300.1040.0",
+      "name": "REVOS Basic Socket Insert 10 Pole + Earth",
+      "description": "Double-lock lever multipole connector; IP54, IP65 with appropriate IP68 glands.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-310-1040-0",
+      "partNo": "70.310.1040.0",
+      "name": "REVOS Basic Plug Insert 10 Pole + Earth",
+      "description": "Double-lock lever multipole connector; IP54, IP65 with appropriate IP68 glands.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-300-1640-0",
+      "partNo": "70.300.1640.0",
+      "name": "REVOS Basic Socket Insert 16 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-310-1640-0",
+      "partNo": "70.310.1640.0",
+      "name": "REVOS Basic Plug Insert 16 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-300-2440-0",
+      "partNo": "70.300.2440.0",
+      "name": "REVOS Basic Socket Insert 24 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-310-2440-0",
+      "partNo": "70.310.2440.0",
+      "name": "REVOS Basic Plug Insert 24 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-300-3253-0",
+      "partNo": "70.300.3253.0",
+      "name": "REVOS Basic Socket Insert 32 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "70-310-3253-0",
+      "partNo": "70.310.3253.0",
+      "name": "REVOS Basic Plug Insert 32 Pole + Earth",
+      "description": "Double-lock lever multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "73-300-0353-0",
+      "partNo": "73.300.0353.0",
+      "name": "REVOS Mini Socket Insert 3 Pole + Earth",
+      "description": "Screw-connect 600V, 10A multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "73-310-0353-0",
+      "partNo": "73.310.0353.0",
+      "name": "REVOS Mini Plug Insert 3 Pole + Earth",
+      "description": "Screw-connect 600V, 10A multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "73-300-0453-0",
+      "partNo": "73.300.0453.0",
+      "name": "REVOS Mini Socket Insert 4 Pole + Earth",
+      "description": "Screw-connect 600V, 10A multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "73-310-0453-0",
+      "partNo": "73.310.0453.0",
+      "name": "REVOS Mini Plug Insert 4 Pole + Earth",
+      "description": "Screw-connect 600V, 10A multipole connector.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-031-4053-1",
+      "partNo": "96.031.4053.1",
+      "name": "GESIS RST20I3 Inline Socket",
+      "description": "3-pole, 20A, IP66/68 and IP69 rated connector system.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-031-5053-1",
+      "partNo": "96.031.5053.1",
+      "name": "GESIS RST20I3 Panel Socket",
+      "description": "3-pole, 20A, IP66/68 and IP69 rated connector system.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-032-4053-1",
+      "partNo": "96.032.4053.1",
+      "name": "GESIS RST20I3 Inline Plug",
+      "description": "3-pole, 20A, IP66/68 and IP69 rated connector system.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-032-5053-1",
+      "partNo": "96.032.5053.1",
+      "name": "GESIS RST20I3 Panel Plug",
+      "description": "3-pole, 20A, IP66/68 and IP69 rated connector system.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-052-4153-1",
+      "partNo": "96.052.4153.1",
+      "name": "RST20I5 Inline Female",
+      "description": "IP65+ rated; screw connect 10–14mm.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-051-4153-1",
+      "partNo": "96.051.4153.1",
+      "name": "RST20I5 Inline Male",
+      "description": "IP65+ rated; screw connect 10–14mm.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-052-4553-1",
+      "partNo": "96.052.4553.1",
+      "name": "RST20I5 Inline Female",
+      "description": "IP65+ rated; screw connect 14–18mm.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "96-051-4553-1",
+      "partNo": "96.051.4553.1",
+      "name": "RST20I5 Inline Male",
+      "description": "IP65+ rated; screw connect 14–18mm.",
+      "categorySlug": "connectors",
+      "subcategorySlug": "multipole-connectors"
+    },
+    {
+      "slug": "58-504-9055-0",
+      "partNo": "58.504.9055.0",
+      "name": "4mm Earth Terminal",
+      "description": "SELOS WT earth terminal with screw connection.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "58-506-9055-0",
+      "partNo": "58.506.9055.0",
+      "name": "6mm Earth Terminal",
+      "description": "SELOS WT earth terminal with screw connection.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "58-503-0055-0",
+      "partNo": "58.503.0055.0",
+      "name": "2.5mm Grey Terminal",
+      "description": "SELOS WT terminal with screw connection.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "58-504-0055-0",
+      "partNo": "58.504.0055.0",
+      "name": "4mm Grey Terminal",
+      "description": "SELOS WT terminal with screw connection.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "58-506-0055-0",
+      "partNo": "58.506.0055.0",
+      "name": "6mm Grey Terminal",
+      "description": "SELOS WT terminal with screw connection.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "07-313-2555-0",
+      "partNo": "07.313.2555.0",
+      "name": "2.5-10 End Plate AP",
+      "description": "Terminal end plate accessory.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "07-313-2655-0",
+      "partNo": "07.313.2655.0",
+      "name": "2.5-10 End Plate TW",
+      "description": "Terminal end plate accessory.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-261-1227-0",
+      "partNo": "Z7.261.1227.0",
+      "name": "Insulated Jumper 2 Pole",
+      "description": "WT2.5mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-261-1327-0",
+      "partNo": "Z7.261.1327.0",
+      "name": "Insulated Jumper 3 Pole",
+      "description": "WT2.5mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-261-1527-0",
+      "partNo": "Z7.261.1527.0",
+      "name": "Insulated Jumper 5 Pole",
+      "description": "WT2.5mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-261-2027-0",
+      "partNo": "Z7.261.2027.0",
+      "name": "Insulated Jumper 10 Pole",
+      "description": "WT2.5mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-280-6227-0",
+      "partNo": "Z7.280.6227.0",
+      "name": "Insulated Jumper 2 Pole",
+      "description": "WT4.0mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-280-6327-0",
+      "partNo": "Z7.280.6327.0",
+      "name": "Insulated Jumper 3 Pole",
+      "description": "WT4.0mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-280-6527-0",
+      "partNo": "Z7.280.6527.0",
+      "name": "Insulated Jumper 5 Pole",
+      "description": "WT4.0mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "z7-280-7027-0",
+      "partNo": "Z7.280.7027.0",
+      "name": "Insulated Jumper 10 Pole",
+      "description": "WT4.0mm terminal jumper bar.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "9708-2s35",
+      "partNo": "9708/2S35",
+      "name": "End Bracket TS35",
+      "description": "DIN rail end bracket, metal foot.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "9708-s35",
+      "partNo": "9708/S35",
+      "name": "End Bracket S35",
+      "description": "DIN rail end bracket, plastic foot.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "wef-1-35",
+      "partNo": "WEF 1 / 35",
+      "name": "End Bracket",
+      "description": "DIN rail end bracket, nylon.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "58-504-7055-0",
+      "partNo": "58.504.7055.0",
+      "name": "WK4/THSI5U Terminal",
+      "description": "4E D/Deck terminal, V0.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminals"
+    },
+    {
+      "slug": "07-313-3355-0",
+      "partNo": "07.313.3355.0",
+      "name": "4E D/Deck End Plate",
+      "description": "End plate for 4E D/Deck terminal.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "terminal-accessories"
+    },
+    {
+      "slug": "81-000-6510-0",
+      "partNo": "81.000.6510.0",
+      "name": "WIPOS PS1 Switched-Mode Power Supply",
+      "description": "PS1 switched-mode DIN-mount power supply, 24V, 1.25A DIN mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "power-supplies"
+    },
+    {
+      "slug": "81-000-6520-0",
+      "partNo": "81.000.6520.0",
+      "name": "WIPOS PS1 Switched-Mode Power Supply",
+      "description": "PS1 switched-mode DIN-mount power supply, 24V, 2.5A DIN mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "power-supplies"
+    },
+    {
+      "slug": "81-000-6530-0",
+      "partNo": "81.000.6530.0",
+      "name": "WIPOS PS1 Switched-Mode Power Supply",
+      "description": "PS1 switched-mode DIN-mount power supply, 24V, 5A DIN mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "power-supplies"
+    },
+    {
+      "slug": "81-000-6540-0",
+      "partNo": "81.000.6540.0",
+      "name": "WIPOS PS1 Switched-Mode Power Supply",
+      "description": "PS1 switched-mode DIN-mount power supply, 24V, 10A DIN mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "power-supplies"
+    },
+    {
+      "slug": "81-000-6550-0",
+      "partNo": "81.000.6550.0",
+      "name": "WIPOS PS1 Switched-Mode Power Supply",
+      "description": "PS1 switched-mode DIN-mount power supply, 24V, 20A DIN mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "power-supplies"
+    },
+    {
+      "slug": "n4d",
+      "partNo": "N4D",
+      "name": "IP65 Plastic Consumer Unit",
+      "description": "4 Pole IP65 Consumer Unit / Enclosure, 1 Row; without earth neutral bar.",
+      "categorySlug": "consumer-units",
+      "subcategorySlug": "ip65-plastic-consumer-units"
+    },
+    {
+      "slug": "n12d",
+      "partNo": "N12D",
+      "name": "IP65 Plastic Consumer Unit",
+      "description": "12 Pole IP65 Consumer Unit / Enclosure, 1 Row; without earth neutral bar.",
+      "categorySlug": "consumer-units",
+      "subcategorySlug": "ip65-plastic-consumer-units"
+    },
+    {
+      "slug": "n24d",
+      "partNo": "N24D",
+      "name": "IP65 Plastic Consumer Unit",
+      "description": "24 Pole IP65 Consumer Unit / Enclosure, 2 Rows; without earth neutral bar.",
+      "categorySlug": "consumer-units",
+      "subcategorySlug": "ip65-plastic-consumer-units"
+    },
+    {
+      "slug": "wy-pa6-v0-ad13-0b",
+      "partNo": "WY-PA6-V0-AD13.0B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID10 x OD13.0, IP68, 100m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wy-pa6-v0-ad15-8b",
+      "partNo": "WY-PA6-V0-AD15.8B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID12 x OD15.8, IP68, 100m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wy-pa6-v0-ad21-2b",
+      "partNo": "WY-PA6-V0-AD21.2B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID17 x OD21.2, IP68, 50m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wy-pa6-v0-ad28-5b",
+      "partNo": "WY-PA6-V0-AD28.5B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID23 x OD28.5, IP68, 50m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wy-pa6-v0-ad34-5b",
+      "partNo": "WY-PA6-V0-AD34.5B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID29 x OD34.5, IP68, 25m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wy-pa6-v0-ad42-5b",
+      "partNo": "WY-PA6-V0-AD42.5B",
+      "name": "PA6-VO Polyamide (Nylon) Conduit",
+      "description": "PA Conduit V0 ID36 x OD42.5, IP68, 25m/roll",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "flexible-ip68-conduit"
+    },
+    {
+      "slug": "wqg-m12b-ad13-0",
+      "partNo": "WQG-M12B/AD13.0",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD13.0 conduit, M12x1.5, 50 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m16b-ad15-8",
+      "partNo": "WQG-M16B/AD15.8",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD15.8 conduit, M16x1.5, 50 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m20b-ad21-2",
+      "partNo": "WQG-M20B/AD21.2",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD21.2 conduit, M20x1.5, 50 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m25b-ad28-5",
+      "partNo": "WQG-M25B/AD28.5",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD28.5 conduit, M25x1.5, 25 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m32b-ad34-5",
+      "partNo": "WQG-M32B/AD34.5",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD34.5 conduit, M32x1.5, 25 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m40b-ad42-5",
+      "partNo": "WQG-M40B/AD42.5",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD42.5 conduit, M40x1.5, 10 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqg-m50b-ad54-5",
+      "partNo": "WQG-M50B/AD54.5",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "AD54.5 conduit, M50x1.5, 10 pack",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqpovk-m12b",
+      "partNo": "WQPOVK-M12B",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "IP67 M12 ventilation plug, RAL9005 black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "wqpovk-m12ow",
+      "partNo": "WQPOVK-M12OW",
+      "name": "Quick Screw Connector / Ventilation Plug",
+      "description": "IP67 M12 ventilation plug, RAL7035 white",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "conduit-accessories"
+    },
+    {
+      "slug": "k99459",
+      "partNo": "K99459",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 2 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99461",
+      "partNo": "K99461",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 4 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99463",
+      "partNo": "K99463",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 6 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99465",
+      "partNo": "K99465",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 8 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99467",
+      "partNo": "K99467",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 10 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99469",
+      "partNo": "K99469",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 12 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k99471",
+      "partNo": "K99471",
+      "name": "Cable Grommet / Entry Component",
+      "description": "EMC KT 14 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39935",
+      "partNo": "K39935",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 2 | 5 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39906",
+      "partNo": "K39906",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 2 | 4 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41201",
+      "partNo": "K41201",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 2 | 6 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39917",
+      "partNo": "K39917",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 2 | 8 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39937",
+      "partNo": "K39937",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 4 | 2 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39909",
+      "partNo": "K39909",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 4 | 4 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k39912",
+      "partNo": "K39912",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 4 | 6 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42502",
+      "partNo": "K42502",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 2 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42504",
+      "partNo": "K42504",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 4 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42506",
+      "partNo": "K42506",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 6 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42508",
+      "partNo": "K42508",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 8 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42510",
+      "partNo": "K42510",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 10 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42512",
+      "partNo": "K42512",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 12 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k42514",
+      "partNo": "K42514",
+      "name": "Cable Grommet / Entry Component",
+      "description": "QT 14 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41251",
+      "partNo": "K41251",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT Blank",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41202",
+      "partNo": "K41202",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 2 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41204",
+      "partNo": "K41204",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 4 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41206",
+      "partNo": "K41206",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 6 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41208",
+      "partNo": "K41208",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 8 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41210",
+      "partNo": "K41210",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 10 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41212",
+      "partNo": "K41212",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 12 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k41214",
+      "partNo": "K41214",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KT 14 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45450",
+      "partNo": "K45450",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT-ER 25 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45452",
+      "partNo": "K45452",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT-ER 25 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45454",
+      "partNo": "K45454",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT-ER 25 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45456",
+      "partNo": "K45456",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT-ER 25 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45024",
+      "partNo": "K45024",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT 20 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45025",
+      "partNo": "K45025",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT 25 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45026",
+      "partNo": "K45026",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT 32 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k45115",
+      "partNo": "K45115",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KVT 63 | 4 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k50705",
+      "partNo": "K50705",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-DPZ 24 | 17 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k43703",
+      "partNo": "K43703",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-DPZ 24 | 17 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k50725",
+      "partNo": "K50725",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-DPZ 24 | 16 Black",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k43725",
+      "partNo": "K43725",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-DPZ 24 | 16 Grey",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k48244",
+      "partNo": "K48244",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-ER 24 | 4",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k48247",
+      "partNo": "K48247",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-ER 24 | 7",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "k48241",
+      "partNo": "K48241",
+      "name": "Cable Grommet / Entry Component",
+      "description": "KEL-ER 24 | 10",
+      "categorySlug": "cable-accessories",
+      "subcategorySlug": "cable-grommets-entry-systems"
+    },
+    {
+      "slug": "14006",
+      "partNo": "14006",
+      "name": "Cole Hersee 1P 1000A Switch",
+      "description": "Battery isolation switch.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "11004-01",
+      "partNo": "11004-01",
+      "name": "Cole Hersee Lockout Red",
+      "description": "Red lockout accessory.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "11001-02",
+      "partNo": "11001-02",
+      "name": "Cole Hersee Lockout Yellow",
+      "description": "Yellow lockout accessory.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "11003-01",
+      "partNo": "11003-01",
+      "name": "Bosch Lockout Red",
+      "description": "Red Bosch lockout accessory.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "11003-02",
+      "partNo": "11003-02",
+      "name": "Bosch Lockout Yellow",
+      "description": "Yellow Bosch lockout accessory.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "14005",
+      "partNo": "14005",
+      "name": "Bosch 2P 1000A Isolation Switch",
+      "description": "2-pole 1000A Bosch isolation switch.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "14008",
+      "partNo": "14008",
+      "name": "Cole Hersee 2P Switch",
+      "description": "2-pole Cole Hersee switch.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct200-420",
+      "partNo": "BS-CT200-420",
+      "name": "DC Current Transformer",
+      "description": "12VDC input, 200A, 4–20mA output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct200-420-24v",
+      "partNo": "BS-CT200-420-24V",
+      "name": "DC Current Transformer",
+      "description": "24VDC input, 200A, 4–20mA output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct100-420",
+      "partNo": "BS-CT100-420",
+      "name": "DC Current Transformer",
+      "description": "12VDC input, 100A, 4–20mA output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct100-420-24v",
+      "partNo": "BS-CT100-420-24V",
+      "name": "DC Current Transformer",
+      "description": "24VDC input, 100A, 4–20mA output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct200-420-5v",
+      "partNo": "BS-CT200-420-5V",
+      "name": "DC Current Transformer",
+      "description": "12VDC input, 200A, 0–5V output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "bs-ct200-420-24-5v",
+      "partNo": "BS-CT200-420-24-5V",
+      "name": "DC Current Transformer",
+      "description": "24VDC input, 200A, 0–5V output.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "fl-40a-100mm",
+      "partNo": "FL-40A-100MM",
+      "name": "Fusible Link Wire",
+      "description": "40A, #18 gauge, 100mm, green.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "fl-50a-100mm",
+      "partNo": "FL-50A-100MM",
+      "name": "Fusible Link Wire",
+      "description": "50A, #18 gauge, 100mm, red.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "fl-60a-100mm",
+      "partNo": "FL-60A-100MM",
+      "name": "Fusible Link Wire",
+      "description": "60A, #16 gauge, 100mm, yellow.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "fl-80a-100mm",
+      "partNo": "FL-80A-100MM",
+      "name": "Fusible Link Wire",
+      "description": "80A, #16 gauge, 100mm, black.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "fl-100a-100mm",
+      "partNo": "FL-100A-100MM",
+      "name": "Fusible Link Wire",
+      "description": "Catalogue lists 100A/100mm blue; gauge shown as #14.",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "battery-current-transformer-and-fusing"
+    },
+    {
+      "slug": "en-ni303020",
+      "partNo": "EN-NI303020",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 300 x 300 x 200mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni403020",
+      "partNo": "EN-NI403020",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 400 x 300 x 200mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni504025",
+      "partNo": "EN-NI504025",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 500 x 400 x 250mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni604025",
+      "partNo": "EN-NI604025",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 600 x 400 x 250mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni605030",
+      "partNo": "EN-NI605030",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 600 x 500 x 300mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni806030",
+      "partNo": "EN-NI806030",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 800 x 600 x 300mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "en-ni1006040",
+      "partNo": "EN-NI1006040",
+      "name": "IP65 Metal Mining Enclosure",
+      "description": "Metal 1000 x 600 x 400mm enclosure with mounting plate",
+      "categorySlug": "mining-specialty",
+      "subcategorySlug": "ip65-mining-standard-enclosures"
+    },
+    {
+      "slug": "bw84045004ls",
+      "partNo": "BW84045004LS",
+      "name": "L-series Actuator",
+      "description": "L-series actuator with Delphi shaft.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "governors-and-actuators"
+    },
+    {
+      "slug": "pg-eg",
+      "partNo": "PG-EG",
+      "name": "Hydraulic Powered Electric Actuator",
+      "description": "Hydraulic powered electric actuator.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "governors-and-actuators"
+    },
+    {
+      "slug": "pisc",
+      "partNo": "PISC",
+      "name": "Proact Integrated Speed Control",
+      "description": "Integrated speed control.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "governors-and-actuators"
+    },
+    {
+      "slug": "bs-esp-rs485",
+      "partNo": "BS-ESP-RS485",
+      "name": "RS485 Line Protector",
+      "description": "2-pole, 10kA, 16.7VAC, DIN rail.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "rsen-2020",
+      "partNo": "RSEN-2020",
+      "name": "Line Protector",
+      "description": "1-phase, 250V, DIN rail.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "esp240-5a",
+      "partNo": "ESP240-5A",
+      "name": "Line Protector",
+      "description": "Full-mode protection, 2-pole, 10kA, 280VAC, DIN rail.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "esp415-d1",
+      "partNo": "ESP415 D1",
+      "name": "Line Protector",
+      "description": "Full-mode protection, 3-pole, 20kA, 280VAC, panel mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "esp240-5a-bx",
+      "partNo": "ESP240-5A/BX",
+      "name": "Line Protector",
+      "description": "Full-mode protection, 2-pole, 5kA, 280VAC, panel mount.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "esp-sl06",
+      "partNo": "ESP SL06",
+      "name": "Line Protector",
+      "description": "Full-mode protection, 2-pole, 10kA, 7.79VAC, DIN rail.",
+      "categorySlug": "control-and-integration",
+      "subcategorySlug": "surge-protectors"
+    },
+    {
+      "slug": "sol20w",
+      "partNo": "SOL20W",
+      "name": "Solar Panel / Regulator",
+      "description": "20W solar panel, 340x240x17mm",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "sol40w",
+      "partNo": "SOL40W",
+      "name": "Solar Panel / Regulator",
+      "description": "40W solar panel, 520x360x25mm",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "sol100w",
+      "partNo": "SOL100W",
+      "name": "Solar Panel / Regulator",
+      "description": "100W solar panel, 535x535x25mm",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "reg12v-10a",
+      "partNo": "REG12V/10A",
+      "name": "Solar Panel / Regulator",
+      "description": "Solar panel regulator 10A",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "reg12v-20a",
+      "partNo": "REG12V/20A",
+      "name": "Solar Panel / Regulator",
+      "description": "Solar panel regulator 20A",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "reg12v-30a",
+      "partNo": "REG12V/30A",
+      "name": "Solar Panel / Regulator",
+      "description": "Solar panel regulator 30A",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "solar-panels-and-regulators"
+    },
+    {
+      "slug": "rl-00103",
+      "partNo": "RL-00103",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 0.18kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    },
+    {
+      "slug": "rl-00202",
+      "partNo": "RL-00202",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 0.37kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    },
+    {
+      "slug": "rl-00201",
+      "partNo": "RL-00201",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 0.75kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    },
+    {
+      "slug": "rl-00403",
+      "partNo": "RL-00403",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 1.1kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    },
+    {
+      "slug": "rl-00402",
+      "partNo": "RL-00402",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 1.5kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    },
+    {
+      "slug": "rl-00803",
+      "partNo": "RL-00803",
+      "name": "Harmonic Filter / Line Reactor",
+      "description": "400VAC, 2.2kW, 3% impedance",
+      "categorySlug": "renewable-energy",
+      "subcategorySlug": "harmonic-filters-and-line-reactors"
+    }
+  ]
+}

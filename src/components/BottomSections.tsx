@@ -1,3 +1,5 @@
+"use client";
+
 import { Shield, FileText, Truck, FileCheck, Headphones, RotateCcw } from "lucide-react";
 import { Button } from "./ui/button";
 import Link from "next/link";
